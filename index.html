@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroPlay - Retro Handheld Consoles</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+        
+        header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.3);
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #e94560;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .logo span {
+            color: #fff;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #e94560;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(180deg, transparent 0%, rgba(233,69,96,0.1) 100%);
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .hero h1 span {
+            color: #e94560;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            color: #aaa;
+            margin-bottom: 40px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            background: #e94560;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(233,69,96,0.4);
+        }
+        
+        .products {
+            padding: 60px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .products h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, background 0.3s;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .product-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        
+        .product-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .product-card p {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+        
+        .price {
+            font-size: 28px;
+            color: #e94560;
+            font-weight: bold;
+        }
+        
+        .features {
+            padding: 60px 40px;
+            background: rgba(0,0,0,0.2);
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-item {
+            text-align: center;
+        }
+        
+        .feature-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-item h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .feature-item p {
+            color: #aaa;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0,0,0,0.3);
+            margin-top: 60px;
+        }
+        
+        footer p {
+            color: #aaa;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Retro<span>Play</span></div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#features">Features</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Relive the <span>Nostalgia</span></h1>
+        <p>Premium retro handheld consoles for the modern gamer. Relive your childhood memories with our authentic handheld gaming devices.</p>
+        <a href="#products" class="cta-button">Shop Now</a>
+    </section>
+    
+    <section class="products" id="products">
+        <h2>Our Collection</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-icon">🎮</div>
+                <h3>RetroBoy Classic</h3>
+                <p>8-bit nostalgia with 200+ built-in games. 3.5" LCD screen, rechargeable battery.</p>
+                <div class="price">$89.99</div>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">🕹️</div>
+                <h3>Pixel Master Pro</h3>
+                <p>16-bit graphics, SNES-style controls. 4.3" display with 32GB storage.</p>
+                <div class="price">$149.99</div>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">👾</div>
+                <h3>NanoArcade Mini</h3>
+                <p>Pocket-sized arcade experience. 100 classic arcade games. LED backlit buttons.</p>
+                <div class="price">$59.99</div>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">📱</div>
+                <h3>RetroDock Elite</h4>
+                <p>Dockable handheld with TV output. 5000+ game library. Multi-language support.</p>
+                <div class="price">$199.99</div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="features" id="features">
+        <h2>Why Choose RetroPlay?</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🚚</div>
+                <h3>Free Shipping</h3>
+                <p>Free worldwide shipping on orders over $50</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🛡️</div>
+                <h3>1 Year Warranty</h3>
+                <p>All products come with a full 12-month warranty</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast Support</h3>
+                <p>24/7 customer support for all your needs</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💾</div>
+                <h3>Game Library</h3>
+                <p>Access to thousands of classic games</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 RetroPlay. All rights reserved. Built for gamers, by gamers.</p>
+    </footer>
+</body>
+</html>
